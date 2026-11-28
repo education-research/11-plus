@@ -48,7 +48,8 @@ fsm17 = fsm17.loc[(fsm17.Home == 'Buckinghamshire')]
 print('2017: Out of a total', n, 'PP-eligible candidates,', len(fsm17), 'are "in county"')
 
 # ... same again for 2018
-fsm18 = pd.read_csv('https://github.com/education-research/11-plus/blob/main/Bias_effect_sizedata/Bucks-FSM6-2018.csv?raw=true')
+fsm18 = pd.read_csv('https://github.com/education-research/11-plus/blob/main/Bias_effect_size/data/Bucks-FSM6-2018.csv?raw=true')
+
 n = len(fsm18)
 fsm18 = fsm18.loc[(fsm18.Home == 'Buckinghamshire')]
 print('2018: Out of a total', n, 'PP-eligible candidates,', len(fsm18), 'are "in county"')
@@ -56,8 +57,8 @@ print('2018: Out of a total', n, 'PP-eligible candidates,', len(fsm18), 'are "in
 # The grammar schools publish test data in PDF format, contrary to s.11 of The Re-use of Public Sector Information
 # Regulations 2015! Results are published with various different candidate info but the ethnicity data was easiest to
 # parse and convert from PDF to CSV.
-csv17 = 'https://github.com/education-research/11-plus/blob/main/data/Bias_effect_sizedata/Bucks-2017_ethnicity.csv?raw=true'
-csv18 = 'https://github.com/education-research/11-plus/blob/main/data/Bias_effect_sizedata/Bucks-2018_ethnicity.csv?raw=true'
+csv17 = 'https://github.com/education-research/11-plus/blob/main/Bias_effect_size/data/Bucks-2017_ethnicity.csv?raw=true'
+csv18 = 'https://github.com/education-research/11-plus/blob/main/Bias_effect_size/data/Bucks-2018_ethnicity.csv?raw=true'
 
 all17 = pd.read_csv(csv17, usecols=['LA', 'STTS'])
 n = len(all17)
@@ -148,7 +149,7 @@ for y in ['all17', 'all18']:
 
 # rename the columns then output the stats as csv with full precision.
 stats.columns = ['2017', '2018']
-stats.to_csv('output/bucks-v7-table-line152.csv')
+stats.to_csv('output/buckinghamshire-FSM-effect-size-line152.csv')
 
 
 """
@@ -183,6 +184,6 @@ plt.subplots_adjust(top=0.97, bottom=0.114, left=0.053, right=0.988, hspace=0.19
 axs[0].axvline(x=121, color='blue', linestyle='dotted', linewidth=1)
 axs[1].axvline(x=121, color='blue', linestyle='dotted', linewidth=1)
 
-fig.savefig(outdir + 'bucks6.py-line192.png', dpi=300)
+fig.savefig('output/bucks6.py-line192.png', dpi=300)
 
 

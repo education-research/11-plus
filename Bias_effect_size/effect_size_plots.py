@@ -60,6 +60,6 @@ ax.set_yticklabels([])
 plt.subplots_adjust(top=0.981, bottom=0.078, left=0.025, right=0.982)
 fig.legend(fontsize=16)
 
-fig.savefig(outdir + 'effect_size_plots.py_line62.png', dpi=300)
+fig.savefig('output/effect_size_plots.py_line62.png', dpi=300)
 
 

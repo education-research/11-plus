@@ -18,7 +18,6 @@ from time import sleep
 # import matplotlib
 # matplotlib.use('Qt5Agg')
 
-outdir = 'Bias_effect_size/output/'
 csv = 'https://github.com/education-research/11-plus/blob/main/Bias_effect_size/data/Kent_FOI_59020546.csv?raw=true'
 # Load raw scores from data disclosed by FOI
 kent = pd.read_csv(csv, usecols=['Week of birth', 'Raw Maths', 'Raw English', 'Raw Reasoning'])
@@ -106,5 +105,5 @@ for t in ['Maths', 'English', 'Reasoning']:
 for t in ['Verbal_Reasoning', 'Non_Verbal_Reasoning']:
     regr('Lincs', lincs[[t, 'days_older']].copy())
 
-results.to_csv(outdir + 'lincs-kent-regression-v2.py.csv', index=False)
+results.to_csv('output/lincs-kent-regression-v2.py.csv', index=False)
 
