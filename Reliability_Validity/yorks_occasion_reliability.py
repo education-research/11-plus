@@ -26,10 +26,8 @@ import statsmodels.formula.api as smf
 import matplotlib
 matplotlib.use('Qt5Agg')
 
-# both these URLs work. I don't know why the second is considered preferable
-# xls = 'https://github.com/education-research/11-plus/raw/refs/heads/main/data/NorthYorkshire_FOI_N2526.xlsx'
+xls = 'https://github.com/education-research/11-plus/raw/refs/heads/main/Reliability_Validity/data/NorthYorkshire_FOI_N2526.xlsx?raw=true'
 
-xls = 'https://raw.githubusercontent.com/education-research/11-plus/main/data/NorthYorkshire_FOI_N2526.xlsx'
 rip = pd.read_excel(xls, 'Ripon Grammar School ')
 erm = pd.read_excel(xls, 'Ermysteds Grammar School ')
 

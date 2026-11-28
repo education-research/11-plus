@@ -15,6 +15,7 @@ from plotly.graph_objs.layout import Legend
 
 matplotlib.use('Qt5Agg')
 
+csv = 'https://github.com/education-research/11-plus/blob/main/Reliability_Validity/data/feldt-data.csv?raw=true'
 df = pd.read_csv('data/feldt-data.csv')
 methods = ['IRT', 'F(X^3)', 'Keats', 'CompBin', 'ANOVA']
 
