@@ -32,8 +32,6 @@ plt.rcParams.update({
     'mathtext.default': 'regular',    # make ALL math use the regular font
 })
 
-outdir = 'Bias_effect_size/output/'
-
 # All data includes out of county candidates which need removing for two reasons
 # 1) These applicants are mostly missing from the PP data.
 # 2) These applicants are not representative. (In county children are automatically enrolled.)
