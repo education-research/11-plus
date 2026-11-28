@@ -1,0 +1,401 @@
+Rank,School,Town,Type,A-level(%A*),A-level(% A*/A),A-level(%A*/B),A-level_rank,GCSE_(%9/8/7),GCSE_rank
+"""1 +2""",The Henrietta Barnett School,-,-,43,81.4,95.2,1,96.9,1
+"""2 -""","Queen Elizabeth's School, Barnet",-,-,52.7,85.2,95.2,1,96.6,2
+"""4 +1""",St Olave's Grammar School,-,-,37.1,74.8,93.4,4,95.1,3
+"""3 -2""",Wilson's School,-,-,39,77.8,93.6,3,94.6,4
+"""6 +1""",The Tiffin Girls' School,-,-,38.3,71.6,90.7,9,94.1,5
+"""5 -1""",Pate's Grammar School,-,-,36.5,73,92.3,6,91.9,6
+"""8 +2""",Altrincham Grammar School for Girls,-,-,30.5,67.6,89,15,90.4,7
+"""7 -1""",Colchester Royal Grammar School,-,-,32.8,72.6,92.2,7,90.2,8
+"""9 +2""","King Edward VI Grammar School, Chelmsford",-,-,34.6,70.5,89.1,14,89.7,9
+"""28 -13""",Kendrick School,-,-,23.4,58.1,79,61,89.3,10
+"""127""","King David High School, Liverpool",-,-,-,-,54.2,325,88.9,11
+"""10 +10""",King Edward VI Camp Hill School for Girls,-,-,30.5,68.4,89.8,13,88,12
+"""21 -8""",King Edward VI Camp Hill School for Boys,-,-,32,62.8,82.9,44,87.4,13
+"""45 -16""",Sutton Coldfield Grammar School for Girls,-,-,19.5,51,73.5,109,86.6,14
+"""11 -2""","King Edward VI School, Stratford",-,-,28.2,67.6,90.1,10,86.3,15
+"""97= -69""",Colchester County High School for Girls,-,-,13.4,36.3,61.6,235,86.2,16
+"""17 +4""",The Latymer School,-,-,31,68,86.6,21,86,17
+"""18 +12""",Stratford Girls' Grammar School,-,-,24.4,62.5,86.7,20,85.7,18
+"""12 -4""",Reading School,-,-,33.1,72.2,90,11,85.7,18
+"""20 -8""",Chelmsford County High School for Girls,-,-,21.1,58.9,84.5,34,85.3,20
+"""19 -6""",Colyton Grammar School,-,-,32.2,65.4,86.2,22,85.3,20
+"""30 +13""",Sutton Grammar School,-,-,20.8,57,80.8,53,85.2,22
+"""16 +18""","St Michael's RC Grammar School, Finchley",-,-,23.3,61.6,88.2,16,84.1,23
+"""42= -9""",Nonsuch High School for Girls,-,-,15.5,48.2,76.2,76,83.8,24
+"""22 +13""",Newstead Wood School,-,-,22.5,58.2,84.6,33,83.7,25
+"""25 +21""",The Judd School,-,-,22.8,58.4,83.2,38,82.2,26
+"""14= +2""",Tonbridge Grammar School,-,-,22.7,63.9,90,11,81.7,27
+"""24 -3""",Altrincham Grammar School for Boys,-,-,28.1,65,84.8,31,81.5,28
+"""38= +11""",Wallington High School for Girls,-,-,20.3,56,79.9,56,81.1,29
+"""37 -12""",The Liverpool Blue Coat School,Liverpool,Selective (100%),23.6,56.8,81.5,51,80.5,30
+"""80 -3""",Heckmondwike Grammar School,-,-,16.8,42.5,68.5,152,78.4,31
+"""13 +4""",Tiffin School,-,-,31.2,71.2,92.6,5,78.1,32
+"""14= +5""",Dartford Grammar School,-,-,25.4,70.7,91.9,8,77.9,33
+"""76 +23""",Denmark Road High School,-,-,12.6,37.7,69.5,145,77.5,34
+"""64 +3""",Woodford County High School,-,-,17,-,74,99,77,35
+"""38= -""",Dr Challoner's High School,-,-,23.2,53.7,82,49,76.9,36
+"""23 +47""",Loreto Grammar School,-,-,19.9,55.5,87.4,17,76.5,37
+"""44 +19""",Sir Thomas Rich's School,-,-,18,50.3,79.9,56,76,38
+"""36 +12""",King Edward VI Five Ways School,-,-,0,57,84,36,76,38
+"""74""",King Edward VI Handsworth School,Birmingham,Selective (100%),10.3,38.1,71,126,75.9,40
+"""32 -11""",Friends' School Lisburn,Lisburn,Selective (100%),21.5,52.9,85.1,28,75.5,41
+"""31 +21""",Langley Grammar School,-,-,27,59.9,85.5,26,75.1,42
+"""29 +12""",Chesham Grammar School,-,-,19.6,55,86.1,23,75.1,42
+"""65 -33""",Sullivan Upper School,Holywood,Selective (100%),11.3,46.5,74.5,93,75.1,42
+"""40 +22""",Westcliff High School for Boys,-,-,22,57.2,83,41,74.9,45
+"""33 +2""",Dr Challoner's Grammar School,-,-,27.7,61.8,85.4,27,74.6,46
+"""141= -33""",Ilford County High School,-,-,7.3,30.8,59.3,265,74.4,47
+"""26 +39""",Dame Alice Owen's School,-,-,29.4,63.3,87,18,74.3,48
+"""58 +69""",Southend High School for Girls,-,-,9.9,38.5,76.5,73,74.1,49
+"""27 +34""",Wallington County Grammar School,-,-,24.9,62.9,86.9,19,73.7,50
+"""62 +43""",Lawrence Sheriff School,-,-,14.3,47.2,76.1,80,73.7,50
+"""68 +53""",Stroud High School,-,-,12,41.8,73.8,105,73.5,52
+"""71 +27""",Chislehurst and Sidcup Grammar School,-,-,14.2,41.8,72.8,118,73.4,53
+"""122 -25""",Upton Court Grammar School,-,-,13.9,36.9,62.4,226,73.3,54
+"""42= +12""",Bishop Vesey's Grammar School,-,-,23,55.8,81.6,50,73.2,55
+"""102 +8""",Urmston Grammar,-,-,-,39,67,171,73,56
+"""34= -3""",Strathearn School,Belfast,Selective (100%),19.4,55.8,85.8,25,73,56
+"""48 +2""",Sale Grammar School,-,-,24,53.4,79.5,58,73,56
+"""57 -20""",Beaconsfield High School,-,-,17,48.2,77.4,68,72.9,59
+"""89 -31""",Aylesbury High School,-,-,16.1,40.3,70,136,72.6,60
+"""109 -62""",Rugby High School,-,-,12.7,37.7,64.9,198,72.5,61
+"""34= +34""",Aquinas Diocesan Grammar School,Belfast,Selective (100%),21.4,59.4,86.1,23,72.4,62
+"""55 +33""",Southend High School For Boys,-,-,11.5,42.7,78.2,62,72.3,63
+"""72 +22""",Dartford Grammar School for Girls,-,-,12.7,41.5,73,115,72.3,63
+"""77 +42""",Townley Grammar School,-,-,9.5,40.9,71.9,122,72,65
+"""83 -24""",Wycombe High School,High Wycombe,Selective (100%),19,45,71,126,72,65
+"""96 +34""",South Wilts Grammar School,-,-,12.3,42.4,69.2,149,72,65
+"""103 +37""",St Bernard's RC Grammar School,-,-,11.2,33.7,67.4,166,71.9,68
+"""59= -4""","The Royal Grammar School, High Wycombe",-,-,16.9,46.1,77.4,68,71.9,68
+"""69 +31""",Westcliff High School for Girls,Westcliff-on-Sea,Selective (100%),12.4,42,74.3,97,71.8,70
+"""61 +3""",Newport Girls' High School,-,-,21.3,49.3,77.7,67,71.3,71
+"""84 +27""",Devonport High School for Girls,-,-,13.4,42,71.3,125,71.1,72
+"""66 +52""",Wolverhampton Girls' High School,-,-,17.6,45.2,75.5,85,70.9,73
+"""54 -10""",Sir William Borlase's Grammar School,-,-,17.1,50,79.3,59,70.8,74
+"""41 -17""","Our Lady and St Patrick's College, Knock",Belfast,Selective (100%),20,58.3,84.7,32,69.8,75
+"""113 -27""",Herschel Grammar School,-,-,8.4,33.7,66.1,180,69,76
+"""121 -8""","Queen Mary's High School, Walsall",-,-,9.8,30.5,64.9,198,68.7,77
+"""46 +5""",Bexley Grammar School,-,-,12.5,45.2,82.2,48,68.6,78
+"""91 +46""",St Ambrose College,-,-,12.1,40.3,72,121,68.1,79
+"""70 +1""",Aylesbury Grammar School,-,-,22.5,55,75.8,82,67.8,80
+"""86 +22""",Alcester Grammar School,-,-,-,41,73,115,67,81
+"""78= +37""",Impington Village College,-,-,12.2,45.1,74.4,95,66.9,82
+"""82 +3""",Lancaster Girls' Grammar School,-,-,16.3,45.6,73.9,102,66.8,83
+"""56 -39""",Lumen Christi College,Derry,Selective (100%),17,53.6,80.7,54,66.8,83
+"""90 -1""",John Hampden Grammar School,-,-,15.5,42,72.9,117,66.5,85
+"""47 +34""","The Skinners' School, Tunbridge Wells",-,-,26.9,56.6,83.1,40,66,86
+"""158 -24""",The Crypt School,-,-,12.3,34.7,60.8,245,65.7,87
+"""129 +3""","Queen Mary's Grammar School, Walsall",-,-,11.6,40.1,65.8,187,65.4,88
+"""52""",Rathmore Grammar School,Belfast,Selective (100%),17.3,52.2,82.5,46,64.8,89
+"""50 -23""",St Dominic's Grammar School for Girls,Belfast,Selective (100%),18,50.4,83,41,64.5,90
+"""147""",Bournemouth School,-,-,14.7,41.6,62.7,219,64.1,91
+"""87 +17""",Bournemouth School for Girls,-,-,17.5,44.2,74.5,93,64,92
+"""118 -42""",Sir Henry Floyd Grammar School,-,-,13.6,38.7,67.9,157,63.8,93
+"""107 -65""","Rainey Endowed School, Magherafelt",Magherafelt,Selective (100%),10.2,36.7,69.9,140,63.8,93
+"""85 -6""",Bishop Wordsworth's School,-,-,18.7,46.4,74.9,91,63.4,95
+"""53 -27""","St Mary's Grammar School, Magherafelt",Magherafelt,Selective (100%),17.8,51.5,83.2,38,63.3,96
+"""171 +3""",Clitheroe Royal Grammar School,-,-,9,31.9,59,267,63,97
+"""63 +9""",Tunbridge Wells Girls' Grammar School,-,-,17.1,49.3,81.5,51,62.7,98
+"""49 +4""",The Rochester Grammar School,-,-,14.3,49.5,84.1,35,62.5,99
+"""111 +17""",Invicta Grammar School,-,-,11.7,35.6,69.7,141,62.3,100
+"""78= -5""",Ballymena Academy,Ballymena,Selective (100%),12.6,44.7,76.8,71,62,101
+"""114 -""",Lancaster Royal Grammar School,-,-,15.5,40.1,69.6,143,61.8,102
+"""208 -17""",Beths Grammar School,Bexley,Selective (100%),6.4,24.9,54.8,321,61.6,103
+"""59= -2""",Tauheedul Islam Girls' High School and Sixth Form College,-,-,15.2,54.3,82.7,45,61.2,104
+"""95 +44""",Haberdashers' Adams,-,-,-,47,75,88,61,105
+"""152 -29""",Weald of Kent Grammar School,-,-,8.3,31.4,64.4,205,60.2,106
+"""51 -12""",St Louis Grammar School,Ballymena,Selective (100%),-,-,85,29,60,107
+"""175 -92""",Royal School Armagh,Armagh,Selective (100%),-,35.2,60.1,252,60,107
+"""143 +38""",Alexandra Park School,-,-,-,35,66,184,60,107
+"""133= +61""",Marling School,-,-,13.6,37.1,68.1,155,59.5,110
+"""116 -47""",Dalriada School,Ballymoney,Selective (100%),14.8,40.7,70.4,133,59.4,111
+"""93 +51""",Parmiter's School,-,-,16.9,49.9,76.2,76,59.3,112
+"""138 +11""","Waldegrave School, Twickenham",-,-,9.9,35.7,67.5,164,58.9,113
+"""99 +2""",Torquay Girls' Grammar School,-,-,17.9,43.9,75,88,58.7,114
+"""104 +52""",Caistor Grammar School,-,-,27.5,53.5,73.3,111,58.7,114
+"""162""",Poole Grammar School,-,-,11.8,35.6,63.4,213,58.6,116
+"""97= -37""",Belfast Royal Academy,Belfast,Selective (100%),13.3,43.9,75.8,82,57.8,117
+"""101 +34""",The Cardinal Vaughan Memorial School,-,-,16.6,45.4,75.2,86,57.8,117
+"""119= +47""",Burnham Grammar School,-,-,13.6,38.5,70.8,130,57.1,119
+"""124 -38""",Dane Court Grammar School,-,-,13.3,38.4,70.4,133,56.7,120
+"""188""",King Edward VI Aston School,-,-,8.5,34.2,59.7,261,56.5,121
+"""150= +40""",Rosebery School,-,-,14.5,37.8,66.4,176,56.3,122
+"""132 +14""",The Grey Coat Hospital,-,-,13.3,41.1,70.1,135,56.2,123
+"""92 +20""","The King's School, Grantham",-,-,20.9,49.4,78.1,63,55.8,124
+"""139 +8""",Kesteven and Grantham Girls' School,-,-,15,35.9,68.9,150,55.6,125
+"""100 +47""",Sir Joseph Williamson's Mathematical School,-,-,18.3,46.3,76.6,72,55.3,126
+"""108 +13""",Hasmonean High School for Girls,-,-,17,52,74,99,55,127
+"""112 -34""",Omagh Academy,Omagh,Selective (100%),12.6,42.1,73.4,110,54.8,128
+"""88 +6""",Camden School for Girls,-,-,20,53,79.1,60,54.6,129
+"""144 -42""",Methodist College Belfast,Belfast,Selective (100%),11.1,36.5,67.9,157,54.4,130
+"""159 -22""",Watford Grammar School for Girls,-,-,17.5,38.9,65.8,187,54.4,130
+"""165= -29""",Highworth Grammar School,-,-,11.1,32.4,64.6,203,54.4,130
+"""123 +18""",Watford Grammar School for Boys,Watford,Partially selective (35%),18.5,48.5,71.7,123,54.3,133
+"""146 -81""",Ripon Grammar School,-,-,15.3,41.7,67.8,160,54.2,134
+"""172= -8""",Bourne Grammar School,-,-,11,33.4,63.3,214,54.1,135
+"""217 +53""",North Halifax Grammar School,-,-,6.7,26,56.7,300,54,136
+"""154 +49""",Cranbrook School,-,-,12.6,36.6,67.4,166,53.8,137
+"""73 +17""","St Paul's School for Girls, Edgbaston",-,-,12.1,46.5,82.3,47,53.3,138
+"""214 -35""",Devonport High School for Boys,-,-,-,-,58,283,53.1,139
+"""119= -37""",Lady Margaret School,-,-,14.1,45.7,73.1,113,52.6,140
+"""165= +27""",The Holt School,-,-,11.9,35.1,66,184,51.7,141
+"""106""",Carrickfergus Grammar School,Carrickfergus,Selective (100%),7.7,37.4,76.2,76,51.6,142
+"""67 -11""","St Andrew's RC School, Leatherhead",-,-,17,53.4,85,29,51.6,142
+"""191= +34""",The Langton Grammar School for Boys,-,-,12.7,34.3,61.9,231,51.4,144
+"""141= +20""","Gordon's School, Woking",-,-,13,39.6,70.9,129,51.2,145
+"""205= +11""",The Hertfordshire and Essex High School and Science College,-,-,7.6,29.5,60.8,245,51.1,146
+"""75 +41""",West London Free School,-,-,-,52,83,41,51,147
+"""115 +13""",Mossbourne Community Academy,-,-,18,-,75,88,51,147
+"""202= +5""",Wembley High Technology College,London,Comprehensive,-,35,61,241,51,147
+"""205= -45""",West Kirby Grammar School,-,-,10.1,34.4,61,241,50.8,150
+"""207 -44""",Roundwood Park School,-,-,9.1,32.6,60.5,247,50.8,150
+"""94 +31""",JCoss (Jewish Community Secondary School),-,-,20.8,48.8,80.5,55,50.4,152
+"""105 +28""",Sandringham School,-,-,15.8,46,77.3,70,50.3,153
+"""148""",Portadown College,Portadown,Selective (100%),13.3,37.1,69.5,145,50.3,153
+"""149 -56""",The Wallace High School,Lisburn,Selective (100%),9.5,37.4,69.5,145,50.1,155
+"""125 -8""","St Peter's RC School, Guildford",-,-,17.6,45.7,73.8,105,50,156
+"""195= +85""",Parliament Hill School,London,Comprehensive,13.1,33.8,62.5,223,49.9,157
+"""137 -14""",Parkstone Grammar School,-,-,13.8,38.5,72.4,120,49.6,158
+"""225= +63""","Sacred Heart High School, Hammersmith",London,Comprehensive,-,24,58,283,49.2,159
+"""210 +66""",The Kingston Academy,-,-,11.5,32.5,61.1,239,48.6,160
+"""155= +42""",St Mark's RC School,London,Comprehensive,8.6,34.8,70,136,48.4,161
+"""184= -64""",Grey Court School,-,-,-,35,65,194,48,162
+"""197= -55""",Orleans Park,-,-,12,30,63,216,48,162
+"""131""",The Royal School Dungannon,Dungannon,Selective (100%),15.8,42.3,74.3,97,48,162
+"""130 -47""",Ballyclare High School,Ballyclare,Selective (100%),13.6,38.2,74.4,95,47.9,165
+"""304 +71""",Mayfield Grammar School,-,-,2.5,18.4,48.5,361,47.9,165
+"""201""",Skipton Girls' High School,Skipton,Selective (100%),11.7,35.7,62.7,219,47.8,167
+"""81 -36""",JFS,-,-,25,55.7,83.6,37,47.8,167
+"""136 +19""",St George's School,Harpenden,Comprehensive,18.3,46.5,73.9,102,47.5,169
+"""220 +17""",Graveney School,-,-,10.7,31.2,59.7,261,47.3,170
+"""117 +28""",St Clement Danes School,-,-,16.4,44.8,76.3,74,47.2,171
+"""168 -19""",Salesian School,-,-,11.5,32.3,67.5,164,47.1,172
+"""191=""",The Fulham Boys School,London,Partially selective (12%),12.9,31.6,64.1,207,47.1,172
+"""244= +99""",Chatham and Clarendon Grammar School,-,-,-,30,57,296,47,174
+"""231 -32""",Torquay Boys' Grammar School,-,-,12.6,37.1,58.6,275,47,174
+"""145 +16""",Limavady Grammar School,Limavady,Selective (100%),9.8,39.6,71.7,123,46.7,176
+"""216 -39""",Hasmonean High School for Boys,-,-,17,41,61,241,46,177
+"""284 -61""",Spalding High School,-,-,-,-,52,339,46,177
+"""197= -44""","Glenthorne High School, Sutton",-,-,-,28,64,208,46,177
+"""240= +73""",Barton Court Grammar School,-,-,-,-,58,283,46,177
+"""292 -17""",Plymouth High School for Girls,-,-,4.9,21.6,51.1,346,46,177
+"""110 -4""",Twyford CofE High School,-,-,-,48,78,65,46,177
+"""225= -66""",Churston Ferrers Grammar School,-,-,7.6,28.2,59.7,261,45.9,183
+"""317 +2""",Guildford County School,-,-,7.9,27.1,47.7,369,45.8,184
+"""140 -37""",Enniskillen Royal Grammar School,Enniskillen,Selective (100%),10.8,39.1,73.8,105,45.7,185
+"""157 +90""","St John the Baptist School, Woking",-,-,14.4,43.8,71,126,45.6,186
+"""193 +143""",Ashmole Academy,-,-,9.8,31.7,64.8,202,45.5,187
+"""126 -""",The St Marylebone CofE School,-,-,16,43,76,81,45.4,188
+"""283 -6""",Maidstone Grammar School for Girls,-,-,8,25.2,52.5,336,45.3,189
+"""177 +24""",High Storrs School,-,-,13.3,34.1,67.1,170,45.3,189
+"""238 +121""","Ursuline High School, Wimbledon",-,-,-,27,58.8,273,45,191
+"""202= -18""",Hinchley Wood School,-,-,14,37,64,208,45,191
+"""187 -17""",Calday Grange Grammar School,-,-,12.9,38.8,65.8,187,44.7,193
+"""243 -27""",Maidstone Grammar School,-,-,4.7,21.2,58.6,275,44.5,194
+"""307 +79""",Teddington School,-,-,8.4,25.8,49.5,356,44.3,195
+"""232 -14""","Balcarras School, Cheltenham",Cheltenham,Comprehensive,8.6,29.8,59.8,259,44.2,196
+"""160= -80""",St Thomas the Apostle School and Sixth Form College,-,-,12.4,39.8,70.7,131,44,197
+"""133= -2""",Cowbridge School,Cowbridge,Comprehensive,26.5,51.4,75.8,82,44,197
+"""222 -18""",Maiden Erlegh School,Reading,Comprehensive,-,33,61,241,44,197
+"""252 -22""",St Richard Reynolds RC College,-,-,9.6,29.2,57.8,288,43.2,200
+"""135 +23""",Kesteven and Sleaford High School,-,-,17.2,46.4,76.2,76,43.1,201
+"""202= -21""",Olchfa School,Swansea,Comprehensive,-,-,65,194,43,202
+"""186""",Prendergast School,-,-,-,35,67,171,43,202
+"""236 -63""",Clapton Girls' Academy,-,-,-,31,60,254,43,202
+"""180 -23""",Didcot Girls' School,-,-,11.1,33.3,67.8,160,43,202
+"""178 +31""",Kings Norton Girls' School and Sixth Form,-,-,-,36,68,156,43,202
+"""194 -15""",Northampton School for Boys,-,-,12.3,37.5,66.1,180,42.9,207
+"""190 -38""","The King's (The Cathedral) School, Peterborough",-,-,12.9,37,66.3,178,42.9,207
+"""251 +8""",The Cherwell School,-,-,13.7,33.1,58.3,278,42.5,209
+"""155= +22""",Durham Johnston Comprehensive School,-,-,20.6,42.6,73.1,113,42.2,210
+"""223= +28""","Queen Elizabeth's Grammar School, Faversham",-,-,11.2,30,61.8,232,41.8,211
+"""181= +6""",Sir John Lawes School,-,-,16.8,40.8,68.3,154,41.8,211
+"""174 +44""",Silverdale School,-,-,12.2,40.6,69.3,148,41.7,213
+"""128 +15""",The London Oratory School,-,-,18.8,46.6,77.8,66,41.6,214
+"""215 +101""",Lymm High School,-,-,12.7,34.2,63.6,212,41.4,215
+"""200 +26""",Tunbridge Wells Grammar School for Boys,-,-,-,35.5,66.1,180,41.3,216
+"""263""",Wirral Grammar School for Boys,-,-,-,-,56.6,303,41.3,216
+"""183""","Emmanuel College, Tyne and Wear",-,-,7.8,34.1,68.5,152,41.2,218
+"""153 -80""",Hockerill Anglo-European College,-,-,18,45.9,73.8,105,41.1,219
+"""209 -34""",Bartholomew School,-,-,12.7,39.1,65,194,41,220
+"""176 -9""",Cheadle Hulme High School,-,-,13.8,44.7,69.7,141,40.5,221
+"""297 +17""",Oakwood Park Grammar School,-,-,-,-,53,331,40.2,222
+"""223= +21""",Tapton School,-,-,13.8,37.1,62.7,219,40.1,223
+"""379""",Tolworth Girls' School and Sixth Form,Surbiton,Comprehensive,-,-,40,396,40,224
+"""314 +47""",Chestnut Grove Academy,-,-,7.9,24.2,50.8,350,40,224
+"""160=""",Lurgan College,Craigavon,Selective (100%),-,-,72.7,119,40,224
+"""364""",Old Swinford Hospital,Stourbridge,Partially selective (35%),4.7,15.8,42.6,390,39.8,227
+"""211 -2""",Rainham Mark Grammar School,-,-,13,37.4,65.3,191,39.6,228
+"""212 +26""",Bishop's Hatfield Girls' School,-,-,10,33.8,65.1,193,39.6,228
+"""172= +17""",Fulford School,-,-,20.6,45.6,70.6,132,39.6,228
+"""179 -25""",St Albans Girls' School,-,-,17.1,38.6,69.6,143,39.5,231
+"""275 -51""","Queen Elizabeth's High School, Gainsborough",-,-,6,28.2,56.5,304,39.2,232
+"""303 +33""",Borden Grammar School,Sittingbourne,Selective (100%),-,-,53,331,39,233
+"""353""","Queen Elizabeth's Girls' School, Barnet",London,Comprehensive,5.1,16.7,44.4,382,39,233
+"""272 +45""",Monk's Walk School,-,-,6.1,26.5,56.9,297,38.8,235
+"""233 -139""",William Perkin CofE High School,London,Partially selective (10%),7.3,28.9,62.5,223,38.8,235
+"""361""",Hautlieu School,St Saviour,Comprehensive,-,19.6,43.6,388,38.6,237
+"""338 -21""",The Belvedere Academy,-,-,8.1,22.2,48.5,361,38.4,238
+"""181= +103""",The Elms Academy,London,Comprehensive,9,36,70,136,38.4,238
+"""359 -92""",Brentwood Ursuline Convent High School,-,-,4.1,21.1,44,386,38.4,238
+"""199 -48""",Glenlola Collegiate School,Bangor,Selective (100%),6.3,28.7,67.7,163,38.3,241
+"""280 +69""",Charters School,-,-,7.5,25.8,56.3,306,38.1,242
+"""184= +10""",Beaumont School,-,-,-,39,70,136,38,243
+"""320= -29""",Comberton Village College,-,-,4.4,23.3,51.1,346,38,243
+"""282 -21""",Harrogate Grammar School,-,-,13,29.5,56.3,306,37.9,245
+"""256=""",Bristol Free School,-,-,7,-,59.8,259,37.9,245
+"""269= -62""",Wren Academy Finchley,-,-,-,-,57.6,291,37.8,247
+"""385 -138""",The Green School for Girls,London,Comprehensive,3.9,20,40,396,37.8,247
+"""253 +16""",Howard of Effingham School,-,-,12.2,33.1,60.2,249,37.8,247
+"""302""",Kings Priory School,North Shields,Partially selective (10%),-,-,53.8,327,37.7,250
+"""242""",St Angela's Ursuline School,-,-,4.7,23.9,62.2,228,37.4,251
+"""195= -28""",Arden Academy,-,-,13.4,41,68.8,151,37.3,252
+"""227= +4""",Saffron Walden County High School,-,-,11.1,33.9,63.8,211,37.3,252
+"""249 +76""",Hitchin Girls' School,-,-,8,29.3,61.2,238,37.2,254
+"""164 +21""",Bohunt School,-,-,17.1,41.9,73.3,111,37.2,254
+"""248 -42""",Kenilworth School,-,-,10.1,31.9,61.4,236,37.1,256
+"""344""",Newlands Girls' School,-,-,-,-,48.5,361,37,257
+"""279 -83""",The Holy Cross School,New Malden,Comprehensive,8.8,26.9,56.9,297,37,257
+"""239 +64""",Kensington Aldridge Academy,-,-,6.8,32.6,62.6,222,36.9,259
+"""351 -111""",The Becket School,-,-,6.2,26.8,47.2,371,36.2,260
+"""336=""","Loreto College, St Albans",St Albans,Comprehensive,-,21,50,353,36,261
+"""163""",Paddington Academy,London,Comprehensive,-,38,74,99,36,261
+"""325 +3""",Gravesend Grammar School,-,-,6.4,24,51.7,343,36,261
+"""230 +12""",Ilkley Grammar School,-,-,12,34.2,64.5,204,36,261
+"""277 +74""",Beechen Cliff School,-,-,7.6,29.1,57.9,287,35.9,265
+"""347 -23""","St Joseph's College, Stoke-on-Trent",-,-,7.4,24.3,48.5,361,35.8,266
+"""250 -38""",Nower Hill High School,-,-,8.8,32.2,62,229,35.6,267
+"""294 -89""",Presdales School,Ware,Comprehensive,8.8,26.7,55.7,314,35.2,268
+"""343 -4""",The St John Henry Newman RC School,Stevenage,Comprehensive,-,-,49.5,356,35.1,269
+"""262 +38""",Wimbledon College,-,-,6.4,27.9,59.9,257,35,270
+"""244= +52""",Central Foundation Boys' School,-,-,-,31,63,216,35,270
+"""287=""","The King David High School, Manchester",-,-,-,-,57.3,292,35,270
+"""227= -16""",Holyport College,-,-,-,42,65,194,35,270
+"""318 -11""",George Abbot School,-,-,11,31,53,331,35,270
+"""260= -58""",The Coopers' Company and Coborn School,-,-,6.6,28.3,60.1,252,34.7,275
+"""313 -142""",St Paul's RC College,-,-,8.8,23.4,53.6,330,34.6,276
+"""273 -5""",St Aidan's CofE High School,-,-,10.9,31.5,59,267,34.5,277
+"""278 -4""",The Ecclesbourne School,-,-,10.3,27.9,58.3,278,34.5,277
+"""254= -18""",Rickmansworth School,Rickmansworth,Partially selective (35%),13.1,34.7,61.8,232,34.4,279
+"""247""",Outwood Academy Easingwold,-,-,10.5,32.3,62.9,218,34.4,279
+"""218= +76""",Wellington School,Altrincham,Comprehensive,7.1,29.6,66.3,178,34.3,281
+"""264 +34""",All Hallows RC School,-,-,15,37.7,60,254,34.3,281
+"""169 +77""",The Cotswold School,-,-,11.9,41.5,73.9,102,34.2,283
+"""218= +32""",Katharine Lady Berkeley's School,Wotton-under-Edge,Comprehensive,15.4,37.6,66.4,176,34.1,284
+"""305=""","Sacred Heart RC High School, Newcastle",-,-,13.1,30.8,55,317,33.9,285
+"""213 +68""",Ponteland High School,Newcastle upon Tyne,Comprehensive,10.7,38,67.8,160,33.7,286
+"""235 +52""","St Mary's RC High School, Chesterfield",-,-,12.3,33.9,64.9,198,33.4,287
+"""287= -54""",Cardinal Newman RC School,Hove,Comprehensive,9,30.5,58.1,281,33.4,287
+"""309 -48""",Coloma Convent Girls' School,Croydon,Comprehensive,5.4,26.4,54.8,321,33.3,289
+"""291 -69""",St Mary's Menston,-,-,9.4,31.6,57.8,288,33.2,290
+"""388""",De Lisle College,-,-,8.6,22.2,40.9,395,33.1,291
+"""150= -58""","St Mary's College, Hull",-,-,9.9,31.6,78.1,63,33,292
+"""328= +48""",Ruislip High School,-,-,-,-,53,331,33,292
+"""267 -28""","Queen Elizabeth High School, Hexham",-,-,12.7,36,60.4,248,32.6,294
+"""384""",The Priory Academy LSST,Lincoln,Comprehensive,0,0,43,389,32.5,295
+"""271 +114""",Hanley Castle High School,-,-,8.9,28,60.2,249,32.3,296
+"""285 -21""",Reach Academy Feltham,-,-,14.4,41.2,58.8,273,32.3,296
+"""234 +24""","All Saints RC School, York",-,-,8.1,33.8,65.7,190,32.2,298
+"""274 +84""",Formby High School,-,-,8.4,34.7,60.2,249,31.8,299
+"""377""",Trinity RC High School,Woodford Green,Comprehensive,8.1,24.2,44.3,384,31.8,299
+"""348""",Anglo European School,-,-,-,-,50,353,31.2,301
+"""300""",Bishop Vaughan RC School,Swansea,Comprehensive,11.9,37.1,57.3,292,31.2,301
+"""227= -""",Alderbrook School and Sixth Form,Solihull,Comprehensive,-,37,67,171,31,303
+"""221 -23""",Ysgol Gyfun Gymraeg Bro Myrddin,Carmarthen,Comprehensive,12.3,39.3,67.9,157,31,303
+"""293 -38""",St Philomena's RC High School for Girls,-,-,-,23,58,283,31,303
+"""331 -43""",Christ's College Finchley,-,-,8.1,18.7,53.7,328,31,303
+"""167 -61""",Yavneh College,-,-,14.8,44.4,76.3,74,30.9,307
+"""170 +43""",Ralph Allen School,-,-,29.6,48,75.2,86,30.8,308
+"""237 +151""",Sherburn High School,-,-,8.7,38.8,66,184,30.7,309
+"""391""",St Gregory's RC College,Bath,Partially selective (9%),7.9,18.9,41.3,393,30.6,310
+"""341 +11""",Whitley Bay High School,-,-,8.4,26.3,52.1,338,30.5,311
+"""320= -69""",Malmesbury School,-,-,-,-,55,317,30.2,312
+"""310 -49""",Alperton Community School,London,Comprehensive,7.8,28.4,56,308,30.2,312
+"""366""",Highdown School and Sixth Form Centre,-,-,6.7,20.4,47.1,372,30.1,314
+"""289""",Eltham Hill School,-,-,-,29.9,59.7,261,30,315
+"""373""",Carre's Grammar School,-,-,8.7,22.1,45.5,379,30,315
+"""311= +15""",Chipping Norton School,-,-,-,30,56,308,30,315
+"""323""",Langley Park School for Boys,-,-,7.7,26.6,55,317,30,315
+"""295 +74""",Becket Keys CofE School,-,-,4.5,26.7,58.2,280,30,315
+"""276 +55""",Highlands School and Sixth Form,-,-,11.4,31.3,61.1,239,29.8,320
+"""362=""",Bishop Challoner RC College,Birmingham,Comprehensive,3.9,17.7,47.9,368,29.8,320
+"""345""",St John's Marlborough,Marlborough,Comprehensive,10.3,28.5,51.7,343,29.7,322
+"""268 +28""",Edgbarrow School,-,-,-,35,62,229,29.1,323
+"""328= +46""",Woodbridge High School,-,-,-,26,55,317,29,324
+"""349 +30""",Rutlish School,-,-,-,24,51,348,29,324
+"""266 +5""",Littleover Community School,Derby,Comprehensive,8.8,32.9,62.5,223,28.9,326
+"""256= +91""",The Broxbourne School,-,-,12.3,32.7,64.3,206,28.9,326
+"""319 +4""","Queens' School, Bushey",Bushey,Partially selective (45%),8.5,26.7,56,308,28.9,326
+"""240=""",Horsforth School,-,-,14.8,38.7,66.7,175,28.7,329
+"""378 -94""",The Bishop's Stortford High School,-,-,5.8,20.7,45.7,377,28.7,329
+"""360""",Oakgrove School,Milton Keynes,Comprehensive,-,-,49,359,28.3,331
+"""380 -1""",Chancellor's School,Hatfield,Partially selective (10%),5.4,18.6,45.7,377,28.3,331
+"""322 -29""",Sydenham School,-,-,-,29,56,308,28,333
+"""315 -75""",Landau Forte College Derby,-,-,7.7,33.1,56.7,300,28,333
+"""299 +58""",Higham Lane School,-,-,6.8,28.3,59,267,27.9,335
+"""324 -68""",Ringwood School,-,-,9.5,24.9,55.8,313,27.8,336
+"""330""",Egglescliffe School,-,-,-,-,55.6,315,27.6,337
+"""381 -17""",St Bede's RC College,-,-,5.5,18.7,46,375,27.5,338
+"""386""",Guru Nanak Sikh Academy,London,Comprehensive,6.5,21.8,45.1,380,27.2,339
+"""301""","The King Edward VI School, Morpeth",Morpeth,Comprehensive,-,-,59.3,265,27,340
+"""394""",St Anthony's Girls' RC Academy,Sunderland,Comprehensive,6.7,16.1,41.6,392,27,340
+"""342""",East Barnet School,London,Comprehensive,6.1,27.7,53.7,328,27,340
+"""296 -62""",The Downs School,-,-,13.9,30.9,59.9,257,26.7,343
+"""335 +63""",Upton-by-Chester High School,-,-,7.8,26.1,55.2,316,26.7,343
+"""367""",Highams Park School,-,-,2.6,17.7,48.7,360,26.6,345
+"""244= -13""",Heathside School,-,-,12.7,38.9,67.3,168,26.5,346
+"""305=""",Blue Coat CofE School and Music College,-,-,-,-,58.9,272,26.2,347
+"""290""",Cheney School,-,-,11.4,33.3,61.4,236,26.1,348
+"""390""",The Bridge Academy,-,-,-,15,44,386,26,349
+"""189 -1""",Archbishop Holgate's School,-,-,13.7,41.5,74.8,92,25.9,350
+"""357= -157""",Kingsbridge Community College,Kingsbridge,Comprehensive,8.5,25.3,50.5,352,25.5,351
+"""368""",Kesgrave High School,Ipswich,Comprehensive,6.5,24.1,49.2,358,25.3,352
+"""383 +1""",City of Norwich School,-,-,8.6,24.7,46.8,374,25.3,352
+"""260= +50""",Hillcrest School and Sixth Form Centre,Birmingham,Comprehensive,5.4,23,64.9,198,25.2,354
+"""286 +101""",Tytherington School,-,-,-,-,62.3,227,25.1,355
+"""316 +5""",Carmel College,-,-,11.7,27.1,58.1,281,25.1,355
+"""382""",Blenheim High School,Epsom,Comprehensive,-,25,47,373,25,357
+"""334""","Cotham School, Bristol",Bristol,Comprehensive,-,-,56.4,305,25,357
+"""372""","The Castle School, Thornbury",Thornbury,Comprehensive,-,-,48,367,25,357
+"""269= -3""",Uckfield College,-,-,12,31,64,208,25,357
+"""374""",Cheltenham Bournside School and Sixth Form Centre,Cheltenham,Comprehensive,-,-,48.2,366,24.4,361
+"""281""",Ysgol Bro Preseli,Crymych,Comprehensive,16.4,40.5,63.1,215,24.3,362
+"""375""",The Nelson Thomlinson School,Wigton,Comprehensive,6.6,22.6,48.3,365,24.1,363
+"""311=""",Southam College,Southam,Comprehensive,-,32,59,267,24,364
+"""399""",Haydon School,London,Comprehensive,-,19,39,399,24,364
+"""258""",Camborne Science and International Academy,Camborne,Comprehensive,19.7,41.3,66.1,180,23.8,366
+"""332 +32""",Hayes School,Bromley,Comprehensive,8.6,24.9,57.2,294,23.8,366
+"""254= +79""",Huntington School,-,-,10.9,37.4,67.3,168,23.4,368
+"""265""",Crickhowell High School,Crickhowell,Comprehensive,15.7,39.1,65.3,191,23.4,368
+"""339""",The Minster School,-,-,7.7,24.1,56,308,23.3,370
+"""370 -49""",St Benedict's RC School,-,-,13.1,26.3,49.7,355,23.1,371
+"""308""",The Emmbrook School,-,-,11.5,32.1,60,254,23,372
+"""356""",Guiseley School,Leeds,Comprehensive,-,29,52,339,23,372
+"""352""",Queens Park Community School,-,-,-,25,53,331,22.9,374
+"""362=""",St Anselm's College,-,-,6.6,25.8,51.3,345,22.9,374
+"""400""",Lord Williams's School,-,-,3.5,16,39,399,22.7,376
+"""298 -20""",Ysgol Eirias,Colwyn Bay,Comprehensive,12.4,34,61.7,234,22.7,376
+"""336=""",Llanidloes High School,Llanidloes,Comprehensive,10.3,32,56.7,300,22.6,378
+"""333 -4""",Norton Hill School,Radstock,Comprehensive,-,-,57.7,290,22.6,378
+"""389 -135""",Beverley High School,Beverley,Comprehensive,11.8,26.4,45.8,376,22.5,380
+"""397""",The Burgate School and Sixth Form,Fordingbridge,Comprehensive,4.3,14.6,39.9,398,22.5,380
+"""396""",Brookfield Community School,Chesterfield,Comprehensive,3.4,20.2,41.1,394,22.4,382
+"""393 -4""",The Willink School,Reading,Comprehensive,7.4,22.5,44.1,385,22.3,383
+"""392""",St Augustine's RC High School,Redditch,Comprehensive,-,-,44.4,382,22.2,384
+"""395""",Wellsway School,-,-,6.9,22.1,42.2,391,22.2,384
+"""357=""",Chew Valley School,-,-,-,-,52.2,337,22.2,384
+"""327 +40""",Sandbach High School and Sixth Form College,Sandbach,Comprehensive,7.7,30.1,58.5,277,22.1,387
+"""369""",Lord Lawson of Beamish Academy,Birtley,Comprehensive,4.3,18.6,51,348,21.5,388
+"""326""",Kings Academy,Cheddar,Comprehensive,8,20.2,59,267,21.2,389
+"""350""",Collingwood College,Camberley,Comprehensive,12.1,28.7,54.8,321,21.1,390
+"""387""",University of Birmingham School,Birmingham,Comprehensive,7.1,22.6,47.6,370,21.1,390
+"""259 +41""",Nailsea School,Bristol,Comprehensive,-,40,67,171,21,392
+"""340""",Keswick School,-,-,9.8,29,57.2,294,20.7,393
+"""365""",Conyers School,-,-,3.9,26,51.9,342,20.7,393
+"""371 +28""",St John Payne RC School,Chelmsford,Comprehensive,2.4,18.9,50.7,351,20.6,395
+"""354""",Richmond School and Sixth Form College,-,-,6.5,27.8,54.2,325,19.3,396
+"""346""",Ark St Alban's Academy,-,-,3.5,18.1,56.9,297,19.2,397
+"""355""",Lytchett Minster School,Lytchett Minster,Comprehensive,8.7,26,54.5,324,18.3,398
+"""376""",Plymstock School,-,-,3.3,21.8,52,339,16.5,399
+"""398""","The Duchess's Community High School, Alnwick",-,-,-,-,44.9,381,12.4,400
