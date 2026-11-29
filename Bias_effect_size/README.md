@@ -108,6 +108,8 @@ Both candidates’ age and socio-economic status are factors which can be determ
 
 *Figure 2: Effect sizes compared*
 
+## Bibliography
+
 BBC News. 2018. ‘Kent County Council Confirms Review on 11+ Coaching Ban’. https://www.bbc.co.uk/news/uk-england-kent-45412252.
 
 BCC. 2018. ‘Buckinghamshire Council, 11-plus Scores’. https://github.com/education-research.
