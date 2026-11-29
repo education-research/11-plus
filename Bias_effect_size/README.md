@@ -21,7 +21,9 @@ Numerous studies have found that coaching, which involves practicing similar mat
 
 The control group (n=184, μ=23.94, σ=11.82) had no coaching. The experimental group (n=189, μ=60.53, σ=15.98) were intensely tutored for a year resulting in differences of 30 – 40 points difference. We first determined the standard deviation across both groups:
 
-$s=\frac{\left(n_{1}\times s_{1}\right)+(n_{2}\times s_{1})}{n_{1}+n_{2}}=13.93$ 
+$$
+s=\frac{\left(n_{1}\times s_{1}\right)+(n_{2}\times s_{1})}{n_{1}+n_{2}}=13.93
+$$ 
 
 Putting these values into Cohen’s equation we get
 
