@@ -40,7 +40,11 @@ We applied five different models (linear regression, the log, square and square 
 
 When it came to predicting the each of the scores, the best explanatory factor came from taking the square root of IDACI. This accounted for (marginally) over 10% of candidates 11-plus final scores. Taking $\sqrt{IDACI}$ also reduced skew from 1.01 to 0.36 as shown in Figure 1.
 
+![reducing skew in IDACI](output/buckinghamshire_idaci2sas_line154.png).
+
 *Figure 1: reducing skew in IDACI*
+
+![√IDACI as predictor of 11-plus test scores](output/buckinghamshire_idaci2sas.py_167_ALL.png).
 
 *Figure 2:* $\sqrt{IDACI}$ *as predictor of 11-plus test scores.*
 
