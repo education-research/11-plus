@@ -47,13 +47,13 @@ Obtaining any data relating to the English 11-plus is very difficult but with pe
 
 *Table 1 regression results (citation needed!!)*
 
-We normalised raw scores (μ=0, σ=1) then used linear regression to determine the coefficient of age on the observed scores. (See the script lincs_kent_regression.py). Effect size is a comparison between two distinct groups but candidates’ ages are a continuous variable. To determine the average difference that age makes we multiplied the daily coefficient by 121 days (1/3 of a year.) This is the mean difference in age between all pairs of children in a given year group.
+Raw scores (μ=0, σ=1) were normalised then linear regression used to determine the coefficient of age on the observed scores. (See the script lincs_kent_regression.py). Effect size is a comparison between two distinct groups but candidates’ ages are a continuous variable. To determine the average difference that age makes we multiplied the daily coefficient by 121 days (1/3 of a year.) This is the mean difference in age between all pairs of children in a given year group.
 
 The lowest effect size observed is for Maths. This is unsurprising as this is normally only taught when children start formal education. The 11-plus is unregulated so there is no consistency on what subjects are tested but the mean effect size we get across all five papers is 0.1σ. This is broadly consistent with different types of tests taken by children in their final year at primary school (Crawford, Dearden, and Meghir 2007).
 
 ## Socio-economic bias (358 words)
 
-Finding suitable data here was also challenging but in 2017 Buckinghamshire’s grammar schools announced they were switching their test provider from the Centre for Evaluation and monitoring (CEM) back to Granada Learning Assessment (GLA). This was despite the fact the grammars had complained five years earlier that GLA’s test favoured pupils from more advantaged backgrounds (Reidy 2014).
+Finding suitable data here was also challenging but in 2017 Buckinghamshire’s grammar schools announced they were switching their test provider from the Centre for Evaluation and monitoring (CEM) back to Granada Learning Assessment (GLA). This was despite the fact the grammars had complained five years earlier that GLA's test favoured pupils from more advantaged backgrounds (Reidy 2014).
 
 This U-turn prompted the council to link Free School Meal (FSM) eligibility to the test results. By default, all Buckinghamshire primary school children are enrolled in the test so, “*The element of self-selection is therefore largely removed.*” (Johnes 2016, page 4). After removing candidates living outside the county, we obtained final scores of over five thousand auto-enrolled candidates along with FSM eligibility for both years as summarised in Table 2.
 
@@ -80,6 +80,8 @@ This U-turn prompted the council to link Free School Meal (FSM) eligibility to t
 
 In 2017 the effect size for FSM eligibility was *minus* 0.879σ resulting in a 5.52% pass rate. The following year the FSM effect size was *minus* 0.906σ and the pass rate only 3.93% compared to the 29.91% pass rate of their peers. The council’s concerns over whether a change of test provider had increased or decreased prejudice towards children from poorly resourced backgrounds misses the point. Both are bad.
 
-Figure 8 shows the normalised distributions of those in receipt of Free School Meals (FSM6) in orange and the control group in blue. The pass rates can be visually quantified as the areas to the right of the vertical blue dotted line showing the qualifying score of 121.
+Figure 1 shows the normalised distributions of those in receipt of Free School Meals (FSM6) in orange and the control group in blue. The pass rates can be visually quantified as the areas to the right of the vertical blue dotted line showing the qualifying score of 121.
 
-*Figure 8: Scores of candidates in receipt of Free School Meals compared to control (derived from BCC 2018)*
+![Description](11-plus/Bias_effect_size/output/buckinghamshire_FSM_effect_size_line185.png).
+
+*Figure 1: Scores of candidates in receipt of Free School Meals compared to control (derived from BCC 2018)*
