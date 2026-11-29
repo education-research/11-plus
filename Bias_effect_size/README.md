@@ -6,7 +6,8 @@ Our research objective was to compare the effect each of three factors has on th
 2. Candidates’ relative age within their year group
 3. Socio-economic status.
 
-We calculated effect sizes to compare each of these. Effect size is a simple but very powerful method to measure the effectiveness of an intervention by comparing a control group ${\overline{x}}_{2}$ against another group ${\overline{x}}_{1}$ which has undergone some intervention (Cohen 2013):
+We calculated effect sizes to compare each of these. Effect size is a simple but very powerful method to measure the effectiveness of an intervention by comparing a control group `${\overline{x}}_{2}$` 
+against another group ${\overline{x}}_{1}$ which has undergone some intervention (Cohen 2013):
 
 $$
 d=\frac{{\overline{x}}_{1}-{\overline{x}}_{2}}{s}
