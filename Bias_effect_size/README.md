@@ -82,7 +82,7 @@ In 2017 the effect size for FSM eligibility was *minus* 0.879σ resulting in a 5
 
 Figure 1 shows the normalised distributions of those in receipt of Free School Meals (FSM6) in orange and the control group in blue. The pass rates can be visually quantified as the areas to the right of the vertical blue dotted line showing the qualifying score of 121.
 
-![Description](output/buckinghamshire_FSM_effect_size_line185.png).
+![The difference in distribution of scores for children in receipt of FSM](output/buckinghamshire_FSM_effect_size_line185.png).
 
 *Figure 1: Scores of candidates in receipt of Free School Meals compared to control (BCC 2018)*
 
@@ -104,7 +104,7 @@ The largest unfairness comes from coaching. Kent County Council ban in school co
 
 Both candidates’ age and socio-economic status are factors which can be determined and therefore adjusted for. The effect size of FSM entitlement is nine times greater than that of candidates’ age. Relative age has been adjusted for over a hundred years which raises the question why no adjustment is made for socio-economic status. Figure 2 shows the relative distributions of scores for each group, compared to a control.
 
-![Description](output/effect_size_plots.py_line62.png).
+![Illustration of the different effect sizes](output/effect_size_plots.py_line62.png).
 
 *Figure 2: Effect sizes compared*
 
