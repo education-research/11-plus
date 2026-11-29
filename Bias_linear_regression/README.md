@@ -65,6 +65,20 @@ Prior to correction, the non-FSM pass rate was 26.2% and FSM 5.7%. When SES is c
 
 *Figure 3:“before and after” adjusting scores for IDACI*
 
+In addition to determining the coefficients Our research in to the [effect of candidates’ age](https://github.com/education-research/11-plus/tree/main/Bias_effect_size) also determined the R-square values as shown in Table 3.
+
+| **Authority** | **Test** | **n=** | **Coefficients ‘days older’.** | **P>\|t\|** | **R2** | **Effect size** |
+| --- | --- | --- | --- | --- | --- | --- |
+| Kent | Maths | 16,386 | 0.000700251 | 1.82E-21 | 0.55% | 0.08473 |
+|  | English |  | 0.00078643 | 1.14E-26 | 0.70% | 0.09516 |
+|  | Reasoning |  | 0.00078589 | 1.23E-26 | 0.69% | 0.09509 |
+| Lincolnshire | Verbal Reasoning | 4,267 | 0.000942611 | 6.12E-11 | 1.00% | 0.11406 |
+|  | Non Verbal Reasoning |  | 0.000957252 | 3.33E-11 | 1.04% | 0.11583 |
+
+*Table 3 regression results (Kent Council 2024; LCGS 2019)*
+
+This varies between tests but the mean value taken across all five is only 0.8%. School entrance exam results have been adjusted for candidates’ relative age for over one hundred years although the adjustment is minimal. Socio-economic status explains more than ten times the final scores but this is not adjusted for.
+
 ## Bibliography
 
 CEM. 2016. ‘Centre for Evaluation and Monitoring 11-plus Scores’.
@@ -72,3 +86,7 @@ CEM. 2016. ‘Centre for Evaluation and Monitoring 11-plus Scores’.
 Coombs, James. 2017. ‘Effects of Tutoring on the 11+’. *TRAK (Education blog)*. https://web.archive.org/web/20260215110711/https://trak.org.uk/negative-effects-of-tutoring-on-ks2-4-progress/ (February 15, 2026).
 
 Gorard, Stephen. 2021. *How to Make Sense of Statistics*. London ; Thousand Oaks, CA: SAGE.
+
+Kent Council. 2024. ‘Kent County Council, 11-plus Scores’. https://github.com/education-research.
+
+LCGS. 2019. ‘Lincolnshire Consortium of Grammar Schools 2019 11-plus Scores’. https://github.com/education-research.
