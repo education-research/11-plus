@@ -82,6 +82,6 @@ In 2017 the effect size for FSM eligibility was *minus* 0.879σ resulting in a 5
 
 Figure 1 shows the normalised distributions of those in receipt of Free School Meals (FSM6) in orange and the control group in blue. The pass rates can be visually quantified as the areas to the right of the vertical blue dotted line showing the qualifying score of 121.
 
-![Description](Bias_effect_size/output/buckinghamshire_FSM_effect_size_line185.png).
+![Description](output/buckinghamshire_FSM_effect_size_line185.png).
 
 *Figure 1: Scores of candidates in receipt of Free School Meals compared to control (derived from BCC 2018)*
