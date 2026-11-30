@@ -19,6 +19,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 import matplotlib
 import numpy as np
+from time import sleep
 from matplotlib.ticker import PercentFormatter
 matplotlib.use('Qt5Agg')
 
@@ -30,11 +31,11 @@ out = pd.DataFrame(columns=['year', 'selective', 'pct_own_aa'])
 # Using np.arange() is a lot neater but returns integers and the loop was originally coded with y as a string.
 for yi in np.arange(2010, 2027, 1):
     y = str(yi)
-    print('processing year', y, end='')
-    # url = 'data/SPC_' + y + '.csv.xz'
-    url = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/SPC_' + y + '.csv.xz'
+    print('Downloading and processing year', y, end='')
+    url = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/data/SPC_' + y + '.csv.xz'
     # loading 30 leftmost columns is sufficient.
     df = pd.read_csv(url, usecols=range(0, 30), encoding='ISO-8859-1', low_memory=False)
+    sleep(3)  # Otherwise, Github gets stroppy.
 
     # Change column names so they are consistent! This will only change the name if the dictionary key matches so,
     # by changing it to something different and unique, any oversights are picked up.
@@ -72,7 +73,7 @@ for yi in np.arange(2010, 2027, 1):
     # Further sanity check.
     gs = df[df['selective']].__len__()
     tot = df.__len__()
-    print(' ... found', gs, 'grammars out of a total', tot, 'schools')
+    print(' ... found', gs, 'selective schools out of a total', tot)
 
     # Work out percentage of selective schools which are own admissions authority
     tdf = df[df['selective']]
@@ -110,12 +111,12 @@ g = sns.catplot(data=out, kind='bar', x='year', y='pct_own_aa', hue='adm_pol', #
                 errorbar='sd', palette='bright', height=6, aspect=2)
 g.legend.set_title('')
 g.despine(left=True)
-g.set_axis_labels('', 'Percentage acting as own admissions authority', fontsize=18)
+g.set_axis_labels('', 'Percentage acting as own admissions authority', fontsize=16)
 sns.move_legend(g, 'upper left', bbox_to_anchor=(0.05, 0.93), fontsize=14)
 for ax in g.axes.flat:
     ax.yaxis.set_major_formatter(PercentFormatter(xmax=1, decimals=0))
 plt.ylim(0, 1)
 # The adjustment appears to depend on resolution of the monitor displaying it! This should work on HD.
 g.figure.subplots_adjust(top=0.866, bottom=0.075, left=0.073, right=0.987, hspace=0.2, wspace=0.2)
-g.figure.savefig('data/SPC.find_pct_own_auth_120.png', dpi=300)  # line numbers shift!
+g.figure.savefig('output/SPC.find_pct_own_auth_120.png', dpi=300)  # line numbers shift!
 

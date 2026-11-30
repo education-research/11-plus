@@ -11,9 +11,9 @@ import matplotlib
 import statsmodels.formula.api as smf
 matplotlib.use('Qt5Agg')
 
-# Data on Y7 provided by DfE via FOI ...
-df = pd.read_excel(open('data/DfE_FOI_2026_0089989.xlsx', 'rb'),
-                    sheet_name='Year 7 entrants', skiprows=4)
+# Data on Y7 FSM @ school level provided by DfE
+xl = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/data/DfE_FOI_2026_0089989.xlsx'
+df = pd.read_excel(xl, sheet_name='Year 7 entrants', skiprows=4)
 
 df.columns = ['Academic_Year', 'urn', 'School_Name', 'Prep_School']
 
@@ -27,7 +27,8 @@ spcols = ['time_period', 'urn', 'school_name', 'admissions_policy', 'part-time f
           'Number of pupils (used for FSM calculation in Performance Tables)',
           'number of pupils known to be eligible for free school meals (Performance Tables)']
 
-spc= pd.read_csv('data/spc_school_level_data_2026.csv', usecols=spcols)
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/data/SPC_2026.csv.xz'
+spc= pd.read_csv(csv, usecols=spcols)
 df_all = pd.merge(df, spc, on='urn', how='inner')
 
 # All the SPC numeric fields are type object because DfE always ensure some dodgy character is included.
@@ -62,9 +63,6 @@ tot_pct_fsm  = 100 * df_all.FSM_num.sum() / df_all.FSM_roll.sum()
 print(f'Total proportion admitted from outside state sector: {tot_pct_prep:.3f}%')
 print(f'Total proportion FSM admitted: {tot_pct_fsm:.3f}%')
 print('Total children in Y7 of 2025/26 cohort is', df_all.Y7roll.sum())
-
-s2i = pd.read_csv('data/School_to_IDACI.csv',
-                  usecols=['URN', 'Easting', 'Northing', 'localIDACI'])
 
 # df_all.to_csv('output/prep_props.csv', index=False)
 

@@ -20,8 +20,8 @@ from matplotlib.lines import lineStyles
 from plotly.graph_objs.layout import Legend
 
 matplotlib.use('Qt5Agg')
-
-df = pd.read_csv('data/Parliament_Research_Data.csv')
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/data/Parliament_Research_Data.csv'
+df = pd.read_csv(csv)
 # Latest research paper says the pre-1967 data relates to both England and Wales (although there isn't a noticeable
 # step change. Wales population is relatively small). Include just the England data.
 

@@ -15,8 +15,8 @@ import plotly.graph_objects as go
 #import matplotlib
 #matplotlib.use('Qt5Agg')
 
-
-ssef = pd.read_csv('data/SSEF-efficacy.csv')
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/data/SSEF_efficacy.csv'
+ssef = pd.read_csv(csv)  
 
 fig = px.scatter(ssef, x='Total Children Admitted',
                  y='Disadvantaged Children Admitted', color='School Name',

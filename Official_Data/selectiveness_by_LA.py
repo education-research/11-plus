@@ -20,7 +20,7 @@ import os
 import geopandas as gpd
 matplotlib.use('Qt5Agg')
 
-print('\n\nDownloading ARCGIS shapefile. This can take a LONG time.')
+print('\n\nDownloading ARCGIS shapefile. This can take a LONG time ... and sometimes returns http 202')
 # ONS data is hosted with a stable ArcGIS Hub URL so this script should continue to work. If deprecated, check out
 # the Counties and Unitary Authorities (December 2025) Boundaries UK BFE on https://hub.arcgis.com
 
@@ -46,9 +46,9 @@ cols = ['new_la_code', 'time_period', 'la_name', 'sex_of_school_description', 'p
         'type_of_establishment', 'denomination', 'admissions_policy', 'urban_rural', 'academy_flag',
         'number_of_key_stage_3_pupils_years_7_to_9', 'number_of_key_stage_4_pupils_years_10_and_11']
 
-# load SPC school level data. (2023-24 data was the latest dataset when this was written.)
-
-df = pd.read_csv('data/spc_school_level_data_2024.csv.xz', usecols=cols)
+# load SPC LA level data. (2023-24 data was the latest dataset when this was written. Not considered worth modifying.)
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/Official_Data/data/spc_LA_level_202324.csv.xz'
+df = pd.read_csv(csv, usecols=cols)
 
 # Filter records to select latest year and education phase "state funded secondary" (~3k remain).
 df = df.loc[((df.time_period == df.time_period.max()) & (df.phase_type_grouping == 'State-funded secondary'))]
@@ -93,7 +93,6 @@ dfp.Total = pd.to_numeric(dfp.Total, errors='coerce').fillna(0).astype(np.int64)
 dfp = dfp.sort_values(['Selective', 'Total'], ascending=[False, False])
 dfp['pct'] = dfp.Selective / dfp.Total
 
-# dfp.to_csv('c:/_python/normal/data/dfp.csv', index=False)
 # need to add 'new_la_code' to dfp so it can be used for the choropeth map as well as the bar chart.
 # create an 'index' dataframe that just maps LA name to new code
 dfi = df[['new_la_code', 'la_name']]

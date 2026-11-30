@@ -19,12 +19,8 @@ from pycirclize import Circos
 import matplotlib
 matplotlib.use('Qt5Agg')
 
-# Data source - see comments at head.
-# Script worked with data downloaded in 2024. Dataset includes multiple years with new year added every year.
-# cbm = pd.read_csv('data/spc_cbm_20240904.csv')   # cbm = Cross Border Migration
-
 # Bad news. GitHub complains when file is > 25MiB.
-# Good news. 7zip reduces 25MiBs to 1.2MiBs with XZ compression and Pandas can open it natively.
+# Good news. 7zip reduces by 10 times with XZ compression which Pandas can open natively.
 url = 'https://raw.githubusercontent.com/education-research/11-plus/main/spc/spc_cbm_20261128.csv.xz'
 cbm = pd.read_csv(url, low_memory=False)
 
