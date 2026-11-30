@@ -30,7 +30,8 @@ def id_of(lab):
 
 
 # Load the data
-df = pd.read_csv('data/English_2024_11-plus_sankey_data.csv')
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/National_Survey/data/English_2024_11-plus_sankey_data.csv'
+df = pd.read_csv(csv)
 
 # Create dictionaries to map colours to RGB/ex codes.
 # For convenience, some keys will be assigned the same values.
@@ -131,7 +132,7 @@ for index, row in df.iterrows():
         print(row.loc['Label'], 'is part of the real group', row.loc['GroupTest'])
         add_link(id_of(row.loc['GroupTest']), id_of(row.loc['Label']), row.loc['tested'], lcs[row.loc['category']])
     else:
-        print(row.loc['Label'], 'is NOT part of a real group')
+        print(row.loc['Label'], 'is a "standalone" test not a group test')
         add_link(id_of(row.loc['provider']), id_of(row.loc['Label'])  , row.loc['tested'], lcs[row.loc['category']])
 
 
