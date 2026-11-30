@@ -1,0 +1,9 @@
+## Schools Pupils and their Characteristics. 
+The English Department for Education publish a lot of data but finding it can be challenging! A good starting point is [https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics](https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics) 
+On that web page is a download all data option. This downloads a zip file. Within that is all the data and the source data guidance from the DfE. Refer to the horse's mouth first! 
+
+One issue is that the DfE can be inconsistent over time in how they name things meaning something which extracts meaningful results from the data might not work with next year's data because a hyphen in the column name has been replaced by an an underscore or one of countless other minor changes. 
+To provide myself with some stability I have compressed and copied the main SPC files to GitHub. (XZ compression algorithm is very efficient - about 10x compression, supported natively by Python Pandas library, and avoids GitHub max file constraints.) 
+Academic years are always confusing. The publications are based on school census data and were previously identified by just the year so for example "2013" contains data relating to the academic year Sept 2012 to June 2013.
+Up to 2022, the SPC data was for a single year at school level. From 2023 onwards, it was aggregated to LA level but included past years' data with a new attribute 'time_period'. From this point onwards, the year is not ambiguous (eg: 202425). 
+After 2022, the main SPC zip file should contain full school level data. This gets quite large. (The latest is 2.7 GiB). If opening some of the older csv files with Python Pandas library, then using encoding='ISO-8859-1' and low_memory=False might increase the chances of it working. 
