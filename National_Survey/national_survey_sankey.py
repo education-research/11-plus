@@ -211,7 +211,7 @@ SankeyH.update_layout(
     height = 2500,)
 
 
-plot(SankeyH, validate=False)
-SankeyH.write_html('output/Sankey.html', auto_open=True)
+# plot(SankeyH, validate=False, auto_open=False)
+SankeyH.write_html('output/Sankey.html', auto_open=False)
 
 

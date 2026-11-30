@@ -1,7 +1,7 @@
 """
-This initially plotted the reliability of the GLA VR and NVR tests as a function of the number of items.
-Candidates have 37.7 seconds to answer each VR question and only 32 second per NVR question.
-A more meaningful comparison is the amount of time on each part of the test.
+This generalises the reliability of a test for any length of test using Spearman Brown prophesy formula
+Using results from yorks_occasions_reliability.py, it plots three different tests on same x-axis
+(One of the tests is the total score from the other two)
 
 """
 
@@ -43,8 +43,8 @@ fig, ax = plt.subplots(figsize=(16, 8))
 
 fsize = 18
 # Start with non-verbal reasoning
-time=40             # value from yorks-v2.py
-rho= 0.8503         # value from yorks-v2.py
+time=40             # value comes from yorks_occasion_reliability.py
+rho= 0.8753         # value comes from yorks_occasion_reliability.py
 lbl = 'Non-Verbal'
 cl = 'orange'
 plotcurve(time, rho, lbl, cl)
@@ -55,8 +55,8 @@ ax.annotate(annot, xy=(40, 0.74), fontsize=fsize,
 
 
 # Verbal Reasoning
-time=50             # value from yorks-v2.py
-rho= 0.8890         # value from yorks-v2.py
+time=50             # value comes from yorks_occasion_reliability.py
+rho= 0.9228         # value comes from yorks_occasion_reliability.py
 lbl = 'Verbal Reasoning'
 cl = 'blue'
 plotcurve(time, rho, lbl, cl)
@@ -66,8 +66,8 @@ ax.annotate(annot, xy=(50, 0.8), fontsize=fsize,
             bbox=dict(boxstyle='round', facecolor='white', edgecolor=cl))
 
 # Total test
-time=90             # value from yorks-v2.py
-rho= 0.9593         # value from yorks-v2.py
+time=90             # value comes from yorks_occasion_reliability.py
+rho= 0.9573         # value comes from yorks_occasion_reliability.py
 lbl = 'Total test'
 cl = 'green'
 plotcurve(time, rho, lbl, cl)
@@ -89,7 +89,7 @@ ax.set_title('Reliability as function of test duration (SAS scores)',
              fontsize=fsize + 4, fontweight='bold', color='black')
 
 # plt.legend(loc='lower right')
-plt.subplots_adjust(top=0.942, bottom=0.085, left=0.048, right=0.991)
+plt.subplots_adjust(top=0.942, bottom=0.085, left=0.048, right=0.971, hspace=0.2, wspace=0.2)
 fig.savefig('output/yorks_reliability_generalised_line93.png', dpi=300)
 
 # An earlier version of this script used the number of test items rather than duration.
@@ -126,5 +126,5 @@ ax.set_title('Reliability as function of number of test items',
              fontsize=12, fontweight='bold', color='black')
 
 # plt.legend(loc='lower right')
-plt.subplots_adjust(top=0.942, bottom=0.085, left=0.048, right=0.991)
+plt.subplots_adjust(top=0.959, bottom=0.065, left=0.041, right=0.982, hspace=0.2, wspace=0.2)
 fig.savefig('output/yorks_reliability_generalised_130.png', dpi=300)

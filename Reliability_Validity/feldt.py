@@ -15,8 +15,8 @@ from plotly.graph_objs.layout import Legend
 
 matplotlib.use('Qt5Agg')
 
-csv = 'https://github.com/education-research/11-plus/blob/main/Reliability_Validity/data/feldt-data.csv?raw=true'
-df = pd.read_csv('data/feldt-data.csv')
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/Reliability_Validity/data/feldt-data.csv'
+df = pd.read_csv(csv)
 methods = ['IRT', 'F(X^3)', 'Keats', 'CompBin', 'ANOVA']
 
 # Create a weighted mean. Start by filling with zeros.
@@ -64,7 +64,6 @@ for r in [0, 1]:
             axx.set_xlabel('Test: ' + cols[c], fontsize=16)
         if c == 0:
             axx.set_ylabel('Grade: ' + str(rows[r]), fontsize=16)
-
 
 
 plt.subplots_adjust(ttop=0.981, bottom=0.113, left=0.051, right=0.991, hspace=0.059, wspace=0.041)

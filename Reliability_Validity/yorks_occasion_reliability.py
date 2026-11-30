@@ -7,14 +7,10 @@ The script compares linked results from candidates sitting the "same" test (diff
 The data includes both raw and age standardised test results. As expected, the reliability coefficient (correlation
 between the scores on each occasion) is higher with raw results.
 
-Version 1 used raw scores but after giving this more thought, the process of standardisation adds error to the
-measurement so ...
-
-Version 2 rewritten to work with standardised scores.
-
+Version 1 used raw scores
+Version 2 rewritten to work with standardised scores (more realistic)
 Version 3 added scatter plots and linear regression (not used)
-
-Version 4 renames column names to make generation of Table 1 in the paper fully automatic.
+Version 4 renames column names and writes data out to csv.
 
 """
 
@@ -26,7 +22,7 @@ import statsmodels.formula.api as smf
 import matplotlib
 matplotlib.use('Qt5Agg')
 
-xls = 'https://github.com/education-research/11-plus/raw/refs/heads/main/Reliability_Validity/data/NorthYorkshire_FOI_N2526.xlsx?raw=true'
+xls = 'https://raw.githubusercontent.com/education-research/11-plus/main/Reliability_Validity/data/NorthYorkshire_FOI_N2526.xlsx'
 
 rip = pd.read_excel(xls, 'Ripon Grammar School ')
 erm = pd.read_excel(xls, 'Ermysteds Grammar School ')
@@ -121,9 +117,8 @@ def plotyorks(x, y, t):
     c = round(c, 4)
     c = t + '\nρ=' + str(c)
     f.ax_joint.text(mx * 0.9, mn * 1.05, c)
-    f.savefig('output/yorks-v4.py_line126_' + t + '.png', format='png', dpi=300)
+    f.savefig('output/yorks_occasion_reliabiity_line126_' + t + '.png', format='png', dpi=300)
     del f, mx
-
 
 plotyorks('NVR_Raw_1', 'NVR_Raw_2', 'Non-Verbal Raw')
 plotyorks('VRR_Raw_1', 'VRR_Raw_2', 'Verbal Raw')
@@ -131,10 +126,4 @@ plotyorks('Tot_Raw_1', 'Tot_Raw_2', 'Total Raw')
 plotyorks('NVR_SAS_1', 'NVR_SAS_2', 'Non-Verbal SAS')
 plotyorks('VRR_SAS_1', 'VRR_SAS_2', 'Verbal SAS')
 plotyorks('Tot_SAS_1', 'Tot_SAS_2', 'Total SAS')
-
-# Linear regression
-lm = smf.ols(formula='Tot_SAS_2 ~ Tot_SAS_1', data=scores).fit()
-print(lm.summary())
-print(lm.pvalues)
-print(lm.params)
 

@@ -1,10 +1,16 @@
 """
 This creates a random bivariate distribution and uses it to empirically estimate the proportion of
 candidates who would be misclassified by a test. All parameters are adjustable but the starting point
-is Coe et al (2008) "Evidence on the effects of selective educational system"
+
+Coe et al (2008) proposes the 11-pus validity should be based on its ability to predict GCSE results.
+The grammar schools prevent test data being used to determine the validity of the test. Coe et al say
+that at best there is a 0.7 correlation between tests taken at age 10 and 16.
+"Evidence on the effects of selective educational system"
 https://www.suttontrust.com/wp-content/uploads/2019/12/SuttonTrustFullReportFinal-1.pdf.
-This proposes validity should be based on the 11-plus predicting GCSE results and concludes that at best
-there is a 0.7 correlation between tests taken at age 10 and 16.
+
+The validity can be estimated by generating random bivariate data with 0.7 correlation, working out where a
+25% pass rate would fall and empirically counting the number of candidates incorrectly classified. (Coe et al
+lowered the pass mark to 29% in their Figure 1 which increases mis-classifications. Tut tut!)
 
 """
 
@@ -132,9 +138,7 @@ def plot_class(xl, yl, p, v):
     plt.xlabel(xl, fontsize=14)
     plt.ylabel(yl, fontsize=14)
     plt.suptitle('Predictive validity at ' + str(v) + ' correlation', y=0.1, fontsize=18)
-    g3.figure.savefig('output/class_accuracy.py_line136.png', format='png', dpi=300)
+    g3.figure.savefig('output/classification_accuracy.py_line136.png', format='png', dpi=300)
 
 
-# First version of plotcoe will not set xlim/ylim might not be needed.
 plot_class('11-plus score', 'GCSE 8 aggregate scores (final school exams at age 16)', 0.75, validity)
-
