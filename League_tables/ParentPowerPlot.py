@@ -25,7 +25,8 @@ import statsmodels.formula.api as smf
 import matplotlib
 matplotlib.use('Qt5Agg')
 
-csv = 'https://github.com/education-research/11-plus/blob/main/League_tables/data/ParentPowerCLEAN+GIAS.csv?raw=true'
+
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/League_tables/data/ParentPowerCLEAN+GIAS.csv'
 pp = pd.read_csv(csv)
 
 # Drop some unwanted columns
@@ -50,7 +51,7 @@ print('Removed schools missing DfE data', pp.__len__(), 'records remaining')
 
 # create some summary stats for a table in the paper.
 print(pp[['Times_rating', 'KS2score', 'Attain8']].describe())
-pp[['Times_rating', 'KS2score', 'Attain8']].describe().to_csv('data/ParentPowerPlot_desc_stats_line52.csv')
+pp[['Times_rating', 'KS2score', 'Attain8']].describe().to_csv('output/ParentPowerPlot_desc_stats_line54.csv')
 
 # Quick scatter plots ...
 fig, axs = plt.subplots(nrows=1, ncols=3, figsize=(18, 6), dpi=100)
@@ -85,7 +86,7 @@ def ppplot(x, y, xl, yl):
     # and top margins by the same amounts!
     # plt.subplots_adjust(left=0.083, bottom=0.073, right=0.981, top=0.981, wspace=0.2, hspace=0.2)
     plt.subplots_adjust(right=0.96, top=0.96)
-    plt.savefig('data/ParentPowerPlot-v2.py-line87' + xl + yl + '.png', dpi=300)
+    plt.savefig('output/ParentPowerPlot-v2.py-line87' + xl + yl + '.png', dpi=300)
 
 
 # NB the jointplot is a figure-level function meaning the only way to create a "single" plot with all three
@@ -102,16 +103,7 @@ ppplot('Attain8', 'Times_rating',  'DfE Attainment 8', 'Times attainment rating'
 | | \ \| |___| |__| | | \ \| |____ ____) |___) |_| || |__| | |\  |
 |_|  \_\______\_____|_|  \_\______|_____/_____/|_____\____/|_| \_|
 
-Calculate correlation and regression values.  
-
-"""
-
-"""
-# print correlation matrix.
-# This duplicates the linear reg script. Both could be combined and tidied up into single script. 
-corr = pp[['Times_rating','KS2score', 'Attain8']].corr()
-print(corr)
-corr.to_csv('data/corr2.csv')
+Calculate correlation, regression values and residuals which are used to exclude a couple of outliers. 
 
 """
 
@@ -135,7 +127,7 @@ pp['A8_predKS2_resid'] = pp.Attain8 - pp.A8_predKS2
 
 # Check the residuals from Times ~ KS2score
 lm = smf.ols(formula='Times_rating ~ KS2score', data=pp).fit()
-print(lm.summary())
+# print(lm.summary())
 # add another column with predicted PP_rating based on DfE Attain8.
 pp['Times_predKS2'] = pp.KS2score * lm.params.iloc[1] + lm.params.iloc[0]
 # Calculate residuals. (NB postive values should be where Times' figure is higher than might be expected.)
@@ -143,8 +135,7 @@ pp['Times_predKS2_resid'] = pp.Attain8 - pp.Times_predKS2
 
 # Calculate the absolute values of the outlier so we can sort.
 pp['abs'] = abs(pp.Times_predA8_resid)
-
 pp = pp.sort_values(by='abs', ascending=False)
 
-pp.to_csv('data/ParentPowerPlot_residuals_line148.csv')
+pp.to_csv('output/ParentPowerPlot_residuals_line140.csv')
 

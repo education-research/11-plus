@@ -20,7 +20,7 @@ import statsmodels.formula.api as smf
 import matplotlib
 matplotlib.use('Qt5Agg')
 
-csv = 'https://github.com/education-research/11-plus/blob/main/League_tables/data/ParentPowerCLEAN+GIAS.csv?raw=true'
+csv = 'https://raw.githubusercontent.com/education-research/11-plus/main/League_tables/data/ParentPowerCLEAN+GIAS.csv'
 pp = pd.read_csv(csv)
 
 # Drop some unwanted columns
@@ -39,7 +39,7 @@ print('Removed non-English schools', pp.__len__(), 'records remaining')
 pp = pp.loc[(pp.KS2score != 0)]
 print('Removed schools missing DfE data', pp.__len__(), 'records remaining')
 
-# Remove 2 schools with unrealistic results.
+# Remove two clear outliers.
 pp = pp.loc[(pp.School_Name != 'King David High School')]
 pp = pp.loc[(pp.School_Name != 'Impington Village College')]
 
@@ -59,7 +59,7 @@ Calculate correlation and regression values.
 # print correlation matrix.
 corr = pp[['Times_rating','KS2score', 'Attain8']].corr()
 print(corr)
-corr.to_csv('data/parent-power-linear-reg-corr-table.csv')
+corr.to_csv('output/ParentPower_linear_reg_line62.csv')
 
 # Times_rating ~ KS2
 lm = smf.ols(formula='Times_rating ~ KS2score', data=pp).fit()
@@ -69,3 +69,52 @@ print(lm.summary())
 lm = smf.ols(formula='Attain8 ~ KS2score', data=pp).fit()
 print(lm.summary())
 
+
+def fittest(df, d, p):
+    """
+    Try several different regression models to see which best fits the data.
+    :param df: Data frame
+    :param d: dependent/response variable
+    :param p: predictor/explanatory variable
+    :return: Dataframe with regression variables
+    """
+    print('\nDifferent models to explain ', d, 'as function of', p)
+    mods = {'ln(x)':  d + ' ~ np.log(' + p + ')',
+              'x (linear)': d + ' ~ ' + p,
+              'exp model': 'np.log(' + d + ') ~ ' + p,
+              'sqrt(x)': d + ' ~ np.sqrt(' + p + ')',
+              'x²': d + ' ~ I(' + p + '**2)',
+              }
+
+
+    res = pd.DataFrame()
+    for nom, form in mods.items():
+        mod = smf.ols(form, data=df).fit()
+        print(f'{nom:12s}  R² = {mod.rsquared:.4f}')
+
+        col = pd.Series([form])  # Start with the formula
+        col = pd.concat([col, pd.Series([mod.rsquared])], ignore_index=True)  # adds R²
+        col = pd.concat([col, mod.params], ignore_index=True)  # adds both parameters (intercept first)
+        col = pd.concat([col, mod.pvalues], ignore_index=True)  # adds both pvalues (intercept first)
+        res = pd.concat([res, col.to_frame().T], ignore_index=True)
+
+    res.columns = ['Formula', 'R-square', 'Intercept', 'coefficient', 'pval_Intercept', 'pval_coefficient']
+    return res
+
+
+# It seems unlikely that there would be a better fit than simple linear regression but since I wrote the above
+# function for something less linear, may as well test all the possibilities.
+vals = pd.DataFrame()
+# 'Times_rating' ~ 'KS2score'
+v = fittest(pp,'Times_rating', 'KS2score').sort_values(['R-square'], ascending=[False])
+vals = pd.concat([vals, v], ignore_index=True)
+
+# 'Attain8' ~ 'KS2score'
+v = fittest(pp,'Attain8', 'KS2score').sort_values(['R-square'], ascending=[False])
+vals = pd.concat([vals, v], ignore_index=True)
+
+# 'Times_rating' ~ 'Attain8'  - a bit contrived perhaps ...
+v = fittest(pp,'Times_rating', 'Attain8').sort_values(['R-square'], ascending=[False])
+vals = pd.concat([vals, v], ignore_index=True)
+
+vals.to_csv('output/ParentPower_linear_reg_line120.csv', index=False)
