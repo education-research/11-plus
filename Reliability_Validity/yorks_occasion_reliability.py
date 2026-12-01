@@ -98,11 +98,13 @@ dfa.to_csv('output/yorks_occasion_reliability_line95.csv')
                                   
 """
 
-def plotyorks(x, y, t):
+def plotyorks(x, y, t, xl, yl):
     """
     :param x: string containing the x-value in scores.
     :param y: string containing the y-value in scores.
     :param t: string what to call the version written to file.
+    :param xl: label for x-axis
+    :param yl: label for y-axis
     :return:
     jointplot with KDE margins look good but not a figure level function so have to create three individual plots
     then use image editing software to join them together.
@@ -116,14 +118,22 @@ def plotyorks(x, y, t):
     c = scores[x].corr(scores[y])
     c = round(c, 4)
     c = t + '\nρ=' + str(c)
-    f.ax_joint.text(mx * 0.9, mn * 1.05, c)
+    f.ax_joint.text(mx * 0.85, mn * 1.05, c)
+    f.set_axis_labels(xlabel=xl, ylabel=yl)
     f.savefig('output/yorks_occasion_reliabiity_line126_' + t + '.png', format='png', dpi=300)
     del f, mx
 
-plotyorks('NVR_Raw_1', 'NVR_Raw_2', 'Non-Verbal Raw')
-plotyorks('VRR_Raw_1', 'VRR_Raw_2', 'Verbal Raw')
-plotyorks('Tot_Raw_1', 'Tot_Raw_2', 'Total Raw')
-plotyorks('NVR_SAS_1', 'NVR_SAS_2', 'Non-Verbal SAS')
-plotyorks('VRR_SAS_1', 'VRR_SAS_2', 'Verbal SAS')
-plotyorks('Tot_SAS_1', 'Tot_SAS_2', 'Total SAS')
+
+plotyorks('NVR_Raw_1', 'NVR_Raw_2', 'Non-Verbal Raw',
+          'Non-Verbal Reasoning FIRST TEST raw scores', 'Non-Verbal Reasoning SECOND TEST raw scores')
+plotyorks('VRR_Raw_1', 'VRR_Raw_2', 'Verbal Raw',
+          'Verbal Reasoning FIRST TEST raw scores', 'Verbal Reasoning SECOND TEST raw scores')
+plotyorks('Tot_Raw_1', 'Tot_Raw_2', 'Total Raw',
+          'Total FIRST TEST raw scores', 'Total SECOND TEST raw scores')
+plotyorks('NVR_SAS_1', 'NVR_SAS_2', 'Non-Verbal SAS',
+          'Non-Verbal Reasoning FIRST TEST std scores', 'Non-Verbal Reasoning SECOND TEST test std scores')
+plotyorks('VRR_SAS_1', 'VRR_SAS_2', 'Verbal SAS',
+          'Verbal ReasoningFIRST TEST std scores', 'Verbal Reasoning SECOND TEST std scores')
+plotyorks('Tot_SAS_1', 'Tot_SAS_2', 'Total SAS',
+          'Total FIRST TEST std scores', 'Total SECOND TEST std scores')
 
