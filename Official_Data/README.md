@@ -4,7 +4,7 @@ The Department of Education (DfE) is part of the UK government but because educa
 
 ## Schools Pupils and Characteristics (SPC)
 
-The ‘SPC’ dataset covers a broad range of areas and is published annually. Websites can change but for some time now the URL [https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics](https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics) has offered an option to “explore and download data” then a further option to “download all data (zip)”. This contains over twenty datasets covering a broad range of school demographic information. There are almost 25,000 schools in England so most datasets are aggregated to local authority level. (A quick way to check is by finding the unique values in the geographic_level attribute. This will either be \[National, Regional, Local Authority] or just School.)
+The ‘SPC’ dataset covers a broad range of areas and is published annually. Websites can change but for some time now the URL [https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics](https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics) has an option to download data all data in a zip archive. This contains over twenty datasets covering a broad range of school demographics. There are almost 25,000 schools in England so most datasets are aggregated to local authority level. (A quick way to check is by finding the unique values in the geographic_level attribute. This will either be \[National, Regional, Local Authority] or just School.)
 
 ### Long verses wide format
 
