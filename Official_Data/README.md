@@ -38,7 +38,7 @@ Phase grouping and admissions policy can be used to determine both the numbers a
 
 Out of just over 150 local authorities, the majority have no grammar schools at all. Only 38 authorities have any selective schools and the proportion of children they education ranges from under 2% in Devon, to 37.7% in Trafford.
 
-![Choropleth map showing percentage of grammar school places by local authority](output/SPC.selectiveness_by_LA_line179.png)
+![Choropleth map showing percentage of grammar school places by local authority](output/selectiveness_by_LA_line179.png)
 
 In the 1990s, the majority of schools operated under legislation set by Parliament. This regulated the curriculum, teachers’ pay, admissions and exclusions (Wolfe 2013). During the debate on the 2010 Academies Act, SoS for Education Michael Gove argued that deregulation of schools 
 would make it “easier for failing schools to be placed in the hands of great sponsors to turn them round, for good schools to take faltering schools under their wing and for all children from disadvantaged backgrounds to benefit from academy status.” He defended the bill, arguing that the 
@@ -47,7 +47,7 @@ would make it “easier for failing schools to be placed in the hands of great s
 “*For community and voluntary controlled schools the admission authority is usually the local authority … Governing bodies are the admission authorities for foundation schools (including Trust schools) and voluntary aided schools.*” (Department for Education 2021). 
 Extracting the governance model recorded against each school from 2010 onwards shows that over 90% of secondary schools now determine their own admissions arrangements. The figure is over 95% for academically selective schools. (See Python script pct_schools_self_admin_auth.py)
 
-![graph showing percentage of schools acting as own admissions authority since 2010](output/SPC.find_pct_own_auth_120.py_line62.png)
+![graph showing percentage of schools acting as own admissions authority since 2010](output/SPC.find_pct_own_auth_120.png)
 
 ## Cross border migration data
 
