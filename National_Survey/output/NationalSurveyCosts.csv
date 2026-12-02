@@ -1,6 +1,6 @@
-﻿provider,#schools,#tested,£costs
-CEM,4,"1,341","£40,415"
-DIY,19,"27,279","£713,570"
-FS,8,"6,491","£86,949"
-GLA,132,"87,858","£2,375,714"
-,163,"122,969","£3,216,649"
+﻿provider,long name,#schools,#tested,£costs
+CEM,Centre for Evaluation and Monitoring,4,"1,341","£40,415"
+DIY,This category covers schools that write their own tests. ,19,"27,279","£713,570"
+FS,Future Stories (subsidiary of Reading School) ,8,"6,491","£86,949"
+GLA,Granada Learning Assessment,132,"87,858","£2,375,714"
+,totals. ,163,"122,969","£3,216,649"
