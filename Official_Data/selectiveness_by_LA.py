@@ -102,7 +102,7 @@ dfi = dfi.drop_duplicates()
 # https://stackoverflow.com/questions/41511730/python-function-similar-to-vlookup-excel#41511789
 dfp.insert(2, 'new_la_code', dfp['la_name'].map(dfi.set_index('la_name')['new_la_code']))
 # print(dfp)
-
+dfp.to_csv('output/selectiveness_by_LA_line105.csv', index=False)
 
 """
  ____    _    ____  ____  _     ___ _____
