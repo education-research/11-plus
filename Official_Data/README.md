@@ -36,7 +36,7 @@ School level data includes the following attributes which can be useful filters.
 Phase grouping and admissions policy can be used to determine both the numbers and proportions of children attending state funded selective schools in each local authority. This reveals the extent to which the “supply” of selective schools is unevenly distributed across England. 
 (See Python script selectiveness_by_LA.py).
 
-Out of just over 150 local authorities, the majority have no grammar schools at all. Only 38 authorities have any selective schools and the proportion of children they education ranges from under 2% in Devon, to 37.7% in Trafford.
+Out of just over 150 local authorities, the majority have no grammar schools at all. Only 38 authorities have any selective schools and the proportion of children they education ranges from under 2% in Devon, to 35.5% in Trafford and Buckinghamshire.
 
 ![Choropleth map showing percentage of grammar school places by local authority](output/selectiveness_by_LA_line179.png)
 
